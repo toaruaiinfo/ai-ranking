@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-24T19:52:01+09:00",
+  "fetched_at": "2026-12-01T21:03:33+09:00",
   "source": "lmarena-ai/leaderboard-dataset",
   "categories": [
     {
@@ -70,63 +70,63 @@
       "key": "work",
       "label": "業務使い",
       "board": "Document",
-      "published": "2026-11-09",
+      "published": "2026-11-30",
       "models": [
         {
           "rank": 1,
           "name": "Claude Fable 5.1 (Max)",
           "org": "anthropic",
-          "score": 1515,
-          "votes": 1453
+          "score": 1514,
+          "votes": 1443
         },
         {
           "rank": 2,
           "name": "Claude Opus 5 (High)",
           "org": "anthropic",
           "score": 1509,
-          "votes": 16189
+          "votes": 16105
         },
         {
           "rank": 3,
           "name": "Claude Opus 4.6 (High)",
           "org": "anthropic",
-          "score": 1508,
-          "votes": 29456
+          "score": 1507,
+          "votes": 29352
         },
         {
           "rank": 4,
           "name": "Claude Opus 4.6",
           "org": "anthropic",
           "score": 1506,
-          "votes": 47264
+          "votes": 47120
         },
         {
           "rank": 5,
           "name": "Claude Fable 5 (High)",
           "org": "anthropic",
-          "score": 1497,
-          "votes": 12357
+          "score": 1496,
+          "votes": 12299
         },
         {
           "rank": 6,
           "name": "Claude Opus 4.7 (High)",
           "org": "anthropic",
-          "score": 1496,
-          "votes": 23327
+          "score": 1495,
+          "votes": 23250
         },
         {
           "rank": 7,
           "name": "Claude Opus 4.7",
           "org": "anthropic",
           "score": 1495,
-          "votes": 23628
+          "votes": 23563
         },
         {
           "rank": 8,
           "name": "GPT-5.5 (High)",
           "org": "openai",
-          "score": 1484,
-          "votes": 27324
+          "score": 1485,
+          "votes": 27210
         }
       ]
     },
@@ -198,63 +198,63 @@
       "key": "video",
       "label": "動画生成",
       "board": "Text to Video",
-      "published": "2026-11-09",
+      "published": "2026-11-30",
       "models": [
         {
           "rank": 1,
           "name": "Gemini Omni 1.2 Flash",
           "org": "google",
-          "score": 1540,
-          "votes": 1714
+          "score": 1541,
+          "votes": 32626
         },
         {
           "rank": 2,
           "name": "Gemini Omni 1.1 Flash",
           "org": "google",
-          "score": 1513,
-          "votes": 1792
+          "score": 1514,
+          "votes": 1786
         },
         {
           "rank": 3,
           "name": "gemini-omni-flash",
           "org": "google",
-          "score": 1509,
-          "votes": 46707
+          "score": 1511,
+          "votes": 57873
         },
         {
           "rank": 4,
-          "name": "FLUX 3 Video",
-          "org": "bfl",
-          "score": 1491,
-          "votes": 1314
+          "name": "kling-4.0-20261103",
+          "org": "kling",
+          "score": 1505,
+          "votes": 1366
         },
         {
           "rank": 5,
           "name": "Grok Imagine Video 1.5",
           "org": "xai",
-          "score": 1488,
-          "votes": 1249
+          "score": 1487,
+          "votes": 1248
         },
         {
           "rank": 6,
-          "name": "Dreamina Seedance 2.0 (720p)",
+          "name": "Dreamina Seedance 2.5 (720p)",
           "org": "bytedance",
-          "score": 1483,
-          "votes": 72137
+          "score": 1487,
+          "votes": 35571
         },
         {
           "rank": 7,
-          "name": "Dreamina Seedance 2.5 (720p)",
+          "name": "Dreamina Seedance 2.0 (720p)",
           "org": "bytedance",
-          "score": 1479,
-          "votes": 25421
+          "score": 1480,
+          "votes": 81098
         },
         {
           "rank": 8,
           "name": "Wan 3.0",
           "org": "alibaba",
           "score": 1476,
-          "votes": 3060
+          "votes": 3057
         }
       ]
     }

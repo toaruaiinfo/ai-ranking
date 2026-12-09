@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T19:49:32+09:00",
+  "fetched_at": "2026-12-09T13:21:31+09:00",
   "source": "lmarena-ai/leaderboard-dataset",
   "categories": [
     {
@@ -134,63 +134,63 @@
       "key": "code",
       "label": "コーディング",
       "board": "WebDev",
-      "published": "2026-12-04",
+      "published": "2026-12-08",
       "models": [
         {
           "rank": 1,
-          "name": "Claude Opus 5.5 (Max)",
+          "name": "Claude Fable 5.2 (xHigh)",
           "org": "anthropic",
-          "score": 1818,
-          "votes": 5737
+          "score": 1817,
+          "votes": 2856
         },
         {
           "rank": 2,
-          "name": "Claude Fable 5.2 (xHigh)",
+          "name": "Claude Opus 5.5 (Max)",
           "org": "anthropic",
-          "score": 1818,
-          "votes": 2712
+          "score": 1817,
+          "votes": 5914
         },
         {
           "rank": 3,
           "name": "Claude Sonnet 5.5 (xHigh)",
           "org": "anthropic",
           "score": 1772,
-          "votes": 7715
+          "votes": 7945
         },
         {
           "rank": 4,
           "name": "GPT-6.2 Astra (Max)",
           "org": "openai",
-          "score": 1771,
-          "votes": 3167
+          "score": 1769,
+          "votes": 3447
         },
         {
           "rank": 5,
           "name": "GPT-6 Astra (Max)",
           "org": "openai",
-          "score": 1763,
-          "votes": 10294
+          "score": 1764,
+          "votes": 10559
         },
         {
           "rank": 6,
-          "name": "Gemini 4 Carbon (High)",
-          "org": "google",
-          "score": 1759,
-          "votes": 3931
-        },
-        {
-          "rank": 7,
           "name": "Gemini 4 Neon (xHigh)",
           "org": "google",
           "score": 1759,
-          "votes": 3678
+          "votes": 3933
+        },
+        {
+          "rank": 7,
+          "name": "Gemini 4 Carbon (High)",
+          "org": "google",
+          "score": 1758,
+          "votes": 4255
         },
         {
           "rank": 8,
           "name": "GPT-6.2 Sol (Max)",
           "org": "openai",
-          "score": 1752,
-          "votes": 3230
+          "score": 1753,
+          "votes": 3481
         }
       ]
     },

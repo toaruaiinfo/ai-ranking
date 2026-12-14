@@ -28,5 +28,6 @@
   "Gemini Omni 1.2 Flash": "Google製の動画生成モデルGemini Omni Flashの新版。Google Cloudで使える。",
   "Dreamina Seedance 2.5 (720p)": "ByteDance製の動画生成モデル。音声付きの長めの動画を一度に作れ、多くの画像・動画を参考にできる。(720p)は解像度。",
   "Gemini 4 Neon (xHigh)": "Google製。開発や知的作業を速くこなすのが得意。Geminiアプリ（有料プラン）やAPIで使える。(xHigh)は考える深さの設定。",
-  "kling-4.0-20261103": "快手（Kuaishou）のKling AI製の動画生成モデル。滑らかな動きやカメラワーク、参照画像やキーフレームでの細かな指定が得意。"
+  "kling-4.0-20261103": "快手（Kuaishou）のKling AI製の動画生成モデル。滑らかな動きやカメラワーク、参照画像やキーフレームでの細かな指定が得意。",
+  "GPT-6.3 Astra (Max)": "OpenAI製の最上位モデル。難しい開発やデザイン、音声・動画の理解が得意。ChatGPT、Codex、APIで使える。(Max)は考える深さの最大設定。"
 }

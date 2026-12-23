@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T19:43:00+09:00",
+  "fetched_at": "2026-12-23T18:40:20+09:00",
   "source": "lmarena-ai/leaderboard-dataset",
   "categories": [
     {
@@ -198,7 +198,7 @@
       "key": "video",
       "label": "動画生成",
       "board": "Text to Video",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "models": [
         {
           "rank": 1,
@@ -209,52 +209,52 @@
         },
         {
           "rank": 2,
+          "name": "Dreamina Seedance 2.6 (720p)",
+          "org": "bytedance",
+          "score": 1583,
+          "votes": 1784
+        },
+        {
+          "rank": 3,
           "name": "Gemini Omni 1.2 Flash",
           "org": "google",
           "score": 1539,
           "votes": 63147
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Gemini Omni 1.1 Flash",
           "org": "google",
           "score": 1513,
           "votes": 1787
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Gemini Omni Flash",
           "org": "google",
           "score": 1511,
           "votes": 66699
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "kling-4.0-20261103",
           "org": "kling",
           "score": 1507,
           "votes": 1350
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Grok Imagine Video 1.5",
           "org": "xai",
           "score": 1487,
           "votes": 1249
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Dreamina Seedance 2.5 (720p)",
           "org": "bytedance",
           "score": 1487,
           "votes": 43592
-        },
-        {
-          "rank": 8,
-          "name": "Dreamina Seedance 2.0 (720p)",
-          "org": "bytedance",
-          "score": 1479,
-          "votes": 85333
         }
       ]
     }

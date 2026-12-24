@@ -33,5 +33,6 @@
   "Gemini Omni Flash": "Google製。言葉で指示するだけの動画生成・編集が得意。GeminiアプリやFlow、YouTube Shorts、Gemini APIで使える。",
   "Muse Video 2": "Meta製の動画生成モデル。映像に合った音声付きの動画作りや編集が得意。MuseやMeta Model APIで使える。",
   "Kimi K3.2 Flash (Max)": "Moonshot AI製の高速モデル。コーディングやエージェント作業が得意。(Max)は考える深さの設定。KimiアプリやKimi Codeで使える。",
-  "Dreamina Seedance 2.6 (720p)": "ByteDance製の動画生成モデル。文章・画像・動画・音声を参考に音声付き動画を作れる。DreaminaやBytePlusのAPIで使える。"
+  "Dreamina Seedance 2.6 (720p)": "ByteDance製の動画生成モデル。文章・画像・動画・音声を参考に音声付き動画を作れる。DreaminaやBytePlusのAPIで使える。",
+  "Claude Opus 5.6 (High)": "Anthropic製。コーディングやエージェント作業、図表の多い資料の読み取りが得意。(High)は考える深さの設定。Claudeアプリや各種APIで使える。"
 }

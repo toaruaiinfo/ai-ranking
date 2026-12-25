@@ -1,68 +1,68 @@
 {
-  "fetched_at": "2026-12-24T18:57:41+09:00",
+  "fetched_at": "2026-12-26T02:10:43+09:00",
   "source": "lmarena-ai/leaderboard-dataset",
   "categories": [
     {
       "key": "daily",
       "label": "普段使い",
       "board": "Text",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "models": [
         {
           "rank": 1,
           "name": "GPT-6.3 Astra (Max)",
           "org": "openai",
           "score": 1552,
-          "votes": 5305
+          "votes": 5330
         },
         {
           "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "org": "google",
-          "score": 1528,
-          "votes": 13775
+          "score": 1529,
+          "votes": 14039
         },
         {
           "rank": 3,
           "name": "Gemini 4 Argon (High)",
           "org": "google",
           "score": 1523,
-          "votes": 44301
+          "votes": 44244
         },
         {
           "rank": 4,
           "name": "Gemini 4 Neon (xHigh)",
           "org": "google",
-          "score": 1517,
-          "votes": 15732
+          "score": 1518,
+          "votes": 16030
         },
         {
           "rank": 5,
           "name": "Muse Wonder (Max)",
           "org": "meta",
-          "score": 1513,
-          "votes": 26526
+          "score": 1515,
+          "votes": 26825
         },
         {
           "rank": 6,
           "name": "Claude Fable 5.2 (Max)",
           "org": "anthropic",
           "score": 1505,
-          "votes": 11005
+          "votes": 11116
         },
         {
           "rank": 7,
           "name": "Claude Fable 5 (High)",
           "org": "anthropic",
           "score": 1504,
-          "votes": 44934
+          "votes": 44919
         },
         {
           "rank": 8,
           "name": "Claude Opus 4.6 (High)",
           "org": "anthropic",
           "score": 1503,
-          "votes": 83645
+          "votes": 83631
         }
       ]
     },
